@@ -4,7 +4,7 @@
   <!-- Author: John Fosu -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="AxisOne is an AI CRM and automation agency for local service businesses in Charlotte and Waxhaw, NC.">
+  <meta name="description" content="AxisOne is an AI CRM and automation agency for local service businesses in the Carolinas.">
   <title>AxisOne | AI Automation for Local Service Businesses</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,6 +13,7 @@
 
   <!-- External CSS -->
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/responsive-overrides.css">
 
   <!-- Internal CSS: styles used only on the home page -->
   <style>
@@ -256,7 +257,19 @@
     <a class="logo" href="index.html">
       <img src="images/axisone-logo.png" alt="AxisOne logo" width="175" height="40">
     </a>
-    <nav class="main-nav" aria-label="Main navigation">
+    <button
+      class="nav-toggle"
+      type="button"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="primary-navigation"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="main-nav" id="primary-navigation" aria-label="Main navigation">
       <ul>
         <li><a class="active" href="index.html" aria-current="page">Home</a></li>
         <li><a href="services.html">Services</a></li>
@@ -341,24 +354,6 @@
             <p class="callout" style="color: #14B8A6;">Your cheapest new job is a customer you already have.</p>
           </article>
         </div>
-      </div>
-    </section>
-
-    <!-- Real result -->
-    <section class="result">
-      <div class="container result-row">
-        <figure class="result-quote">
-          <span class="pill">Real result</span>
-          <blockquote>
-            <p>“We texted our old customer list on a Monday and had the next two weeks booked by Friday. I didn’t have to do anything but show up.”</p>
-          </blockquote>
-          <figcaption><cite>Owner, carpet &amp; upholstery cleaning company · Waxhaw, NC</cite></figcaption>
-        </figure>
-        <ul class="result-numbers">
-          <li><strong>38</strong> past customers rebooked in 30 days</li>
-          <li><strong>$11,400</strong> in revenue from an existing list</li>
-          <li><strong>0</strong> new ad spend</li>
-        </ul>
       </div>
     </section>
 
@@ -460,7 +455,7 @@
             <ul>
               <li><a href="mailto:info@axisonehq.com">info@axisonehq.com</a></li>
               <li><a href="tel:+13083651577">(308) 365-1577</a></li>
-              <li>Charlotte, NC metro area</li>
+              <li>The Carolinas</li>
             </ul>
           </address>
         </div>
@@ -483,5 +478,6 @@
     </div>
   </footer>
 
+  <script src="js/mobile-nav.js" defer></script>
 </body>
 </html>

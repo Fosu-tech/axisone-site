@@ -4,7 +4,7 @@
   <!-- Author: John Fosu -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="AxisOne helps medspas, dental offices, home services, pet groomers, cleaning companies, and salons in the Charlotte area book more jobs.">
+  <meta name="description" content="AxisOne helps medspas, dental offices, home services, pet groomers, cleaning companies, and salons in the Carolinas book more jobs.">
   <title>Industries | AxisOne</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,6 +13,7 @@
 
   <!-- External CSS -->
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/responsive-overrides.css">
 
   <!-- Internal CSS: styles used only on this page -->
   <style>
@@ -28,7 +29,19 @@
     <a class="logo" href="index.html">
       <img src="images/axisone-logo.png" alt="AxisOne logo" width="175" height="40">
     </a>
-    <nav class="main-nav" aria-label="Main navigation">
+    <button
+      class="nav-toggle"
+      type="button"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="primary-navigation"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="main-nav" id="primary-navigation" aria-label="Main navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="services.html">Services</a></li>
@@ -46,7 +59,7 @@
     <section class="page-hero">
       <div class="container">
         <span class="pill">Industries</span>
-        <h1>Built for the businesses that keep Charlotte running.</h1>
+        <h1>Built for the businesses that keep the Carolinas running.</h1>
         <p class="lead">Every industry loses customers in a different spot. Find yours below and see exactly how we fix it.</p>
         <ul class="chip-row">
           <li><a href="#medspa">Medspa</a></li>
@@ -196,7 +209,7 @@
             <ul>
               <li><a href="mailto:info@axisonehq.com">info@axisonehq.com</a></li>
               <li><a href="tel:+13083651577">(308) 365-1577</a></li>
-              <li>Charlotte, NC metro area</li>
+              <li>The Carolinas</li>
             </ul>
           </address>
         </div>
@@ -219,5 +232,6 @@
     </div>
   </footer>
 
+  <script src="js/mobile-nav.js" defer></script>
 </body>
 </html>
