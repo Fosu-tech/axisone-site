@@ -4,6 +4,8 @@
   <!-- Author: John Fosu -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="John Fosu">
+  <meta name="theme-color" content="#15142E">
   <meta name="description" content="Simple AxisOne pricing with no long contracts. Month-to-month, fully done for you.">
   <title>Pricing | AxisOne</title>
 
@@ -13,6 +15,7 @@
 
   <!-- External CSS -->
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/responsive-overrides.css">
 
   <!-- Internal CSS: styles used only on this page -->
   <style>
@@ -32,7 +35,19 @@
     <a class="logo" href="index.html">
       <img src="images/axisone-logo.png" alt="AxisOne logo" width="175" height="40">
     </a>
-    <nav class="main-nav" aria-label="Main navigation">
+    <button
+      class="nav-toggle"
+      type="button"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="primary-navigation"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="main-nav" id="primary-navigation" aria-label="Main navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="services.html">Services</a></li>
@@ -217,5 +232,7 @@
     </div>
   </footer>
 
+  <!-- Mobile navigation menu -->
+  <script src="js/mobile-nav.js" defer></script>
 </body>
 </html>
